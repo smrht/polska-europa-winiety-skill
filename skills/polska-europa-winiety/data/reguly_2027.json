@@ -1,0 +1,396 @@
+{
+  "wersja": "2027.1",
+  "sprawdzono": "2026-12-30",
+  "ważność_danych_dni": 90,
+  "opis": "Zestaw zasad opłat drogowych dla samochodów osobowych i kamperów do 3,5 t (oraz motocykli i przyczep) przy wyjeździe z Polski. Opracowano na podstawie oficjalnych stron operatorów drogowych.",
+  "kursy_orientacyjne": {
+    "data": "2026-12-22",
+    "zrodlo": "Europejski Bank Centralny (EBC)",
+    "EUR_PLN": 4.4338,
+    "EUR_CZK": 24.435,
+    "EUR_CHF": 0.9247,
+    "EUR_HUF": 365.85
+  },
+  "trasy_przykladowe": {
+    "chorwacja-austria": {
+      "nazwa": "Polska → Chorwacja przez Czechy, Austrię i Słowenię",
+      "kraje": ["PL", "CZ", "AT", "SI", "HR"],
+      "odcinki_specjalne": ["PL_A4_KATOWICE_KRAKOW", "AT_A9_PYHRN", "HR_CROLIBERTAS"],
+      "opis": "Najczęstsza trasa z zachodniej i centralnej Polski (przez Cieszyn/Gorzyczki, Brno, Wiedeń, Graz i Maribor)."
+    },
+    "chorwacja-karawanki": {
+      "nazwa": "Polska → Chorwacja (Istria) przez Austrię, tunel Karawanki i Słowenię",
+      "kraje": ["PL", "CZ", "AT", "SI", "HR"],
+      "odcinki_specjalne": ["AT_A10_TAUERN", "AT_A11_KARAWANKEN", "HR_CROLIBERTAS"],
+      "opis": "Wariant przez Salzburg, Villach i tunel Karawanki w stronę Istrii lub zachodniej Słowenii."
+    },
+    "chorwacja-wegry": {
+      "nazwa": "Polska → Chorwacja przez Słowację i Węgry",
+      "kraje": ["PL", "SK", "HU", "HR"],
+      "odcinki_specjalne": ["HR_CROLIBERTAS"],
+      "opis": "Wariant ze wschodniej i południowej Polski bez winiety austriackiej i słoweńskiej."
+    },
+    "wlochy-brenner": {
+      "nazwa": "Polska → Włochy przez Czechy i Austrię (Brenner)",
+      "kraje": ["PL", "CZ", "AT", "IT"],
+      "odcinki_specjalne": ["AT_A13_BRENNER", "IT_A36_PEDEMONTANA"],
+      "opis": "Popularna trasa nad Gardę, do Dolomitów i północnych Włoch."
+    },
+    "austria-narty": {
+      "nazwa": "Polska → Austria na narty przez Czechy",
+      "kraje": ["PL", "CZ", "AT"],
+      "odcinki_specjalne": ["AT_A10_TAUERN"],
+      "opis": "Dojazd na ferie w Alpy (np. Flachau, Schladming, Zell am See)."
+    },
+    "szwajcaria": {
+      "nazwa": "Polska → Szwajcaria przez Niemcy",
+      "kraje": ["PL", "DE", "CH"],
+      "odcinki_specjalne": [],
+      "opis": "Przejazd bezpłatnymi autostradami w Niemczech i winieta roczna w Szwajcarii."
+    },
+    "francja-normandia": {
+      "nazwa": "Polska → Francja (Normandia / A13–A14) przez Niemcy",
+      "kraje": ["PL", "DE", "FR"],
+      "odcinki_specjalne": ["FR_SANEF_A13_A14"],
+      "opis": "Przejazd przez Niemcy do Francji z odcinkami bez bramek (flux libre)."
+    }
+  },
+  "kraje": {
+    "PL": {
+      "nazwa": "Polska",
+      "system": "odcinkowy_wybrane",
+      "winieta": false,
+      "operator": "GDDKiA oraz koncesjonariusze (A1 AmberOne, A2 Autostrada Wielkopolska, A4 Stalexport do 15.03.2027)",
+      "zrodlo_url": "https://www.gov.pl/web/gddkia",
+      "uwagi": [
+        "Państwowe autostrady A2 (Konin–Stryków) i A4 (Wrocław–Sośnica) są bezpłatne dla pojazdów do 3,5 t.",
+        "Od 16 marca 2027 r. odcinek A4 Katowice–Kraków przechodzi pod zarząd GDDKiA i staje się bezpłatny dla aut osobowych do 3,5 t (koniec koncesji Stalexport 15.03.2027).",
+        "Odcinki koncesyjne A1 (Rusocin–Nowa Wieś) i A2 (Świecko–Konin) pozostają płatne na bramkach lub przez videotolling."
+      ]
+    },
+    "CZ": {
+      "nazwa": "Czechy",
+      "system": "winieta",
+      "winieta": true,
+      "waluta": "CZK",
+      "operator": "SFDI / eDalnice",
+      "zrodlo_url": "https://edalnice.gov.cz",
+      "max_dni_naprzod": 30,
+      "motocykl_zwolniony": true,
+      "przyczepa_osobna": false,
+      "produkty": [
+        {"kod": "d1", "nazwa": "1 dzień", "dni": 1, "cena_2026": 230, "cena_2027": 230, "regula": "W 2026 r. ważna do 23:59 dnia kalendarzowego; od 1.01.2027 r. (ustawa nr 221/2026) ważna 24 godziny od wybranej godziny przy zakupie na 2027 r."},
+        {"kod": "d10", "nazwa": "10 dni", "dni": 10, "cena_2026": 300, "cena_2027": 300, "regula": "10 kolejnych dni kalendarzowych z dniem rozpoczęcia włącznie."},
+        {"kod": "d30", "nazwa": "30 dni", "dni": 30, "cena_2026": 480, "cena_2027": 480, "regula": "30 kolejnych dni kalendarzowych z dniem rozpoczęcia włącznie."},
+        {"kod": "y", "nazwa": "roczna (365 dni)", "dni": 365, "cena_2026": 2570, "cena_2027": 2570, "regula": "365 dni od wybranej daty rozpoczęcia."}
+      ],
+      "uwagi": [
+        "Motocykle są zwolnione z opłaty.",
+        "Przyczepa ciągnięta przez auto do 3,5 t nie wymaga osobnej winiety.",
+        "Polskie auta elektryczne wymagają wcześniejszego zgłoszenia zwolnienia w eDalnice.",
+        "LPG nie daje zniżki; zniżki dotyczą CNG/biometanu i PHEV do 50 g CO2/km."
+      ]
+    },
+    "AT": {
+      "nazwa": "Austria",
+      "system": "winieta_i_odcinki",
+      "winieta": true,
+      "waluta": "EUR",
+      "operator": "ASFINAG",
+      "zrodlo_url": "https://www.asfinag.at/en/toll/vignette/",
+      "max_dni_naprzod": 365,
+      "motocykl_zwolniony": false,
+      "przyczepa_osobna": false,
+      "okres_karencji_konsument_online_dni": 18,
+      "produkty_z_karencja": ["m2", "y"],
+      "produkty": [
+        {"kod": "d1", "nazwa": "1 dzień", "dni": 1, "cena_2026": 9.60, "cena_2027": 9.80, "cena_motocykl_2027": 3.90, "regula": "1 dzień kalendarzowy (00:00–23:59), brak 18-dniowej karencji."},
+        {"kod": "d10", "nazwa": "10 dni", "dni": 10, "cena_2026": 12.80, "cena_2027": 13.00, "cena_motocykl_2027": 5.20, "regula": "10 kolejnych dni kalendarzowych z dniem startu włącznie, brak 18-dniowej karencji."},
+        {"kod": "m2", "nazwa": "2 miesiące", "dni": 60, "typ_okresu": "miesiace_2", "cena_2026": 32.00, "cena_2027": 32.60, "cena_motocykl_2027": 13.00, "regula": "2 miesiące od daty startu. Przy zakupie online jako osoba prywatna w ASFINAG ważna najwcześniej 18. dnia po zakupie."},
+        {"kod": "y", "nazwa": "roczna", "typ_okresu": "rok_winietowy_14m", "cena_2026": 106.80, "cena_2027": 108.90, "cena_motocykl_2027": 43.60, "regula": "Rocznik 2027 ważny od 1.12.2026 do 31.01.2028 (14 miesięcy). Przy zakupie online jako konsument w ASFINAG ważna najwcześniej 18. dnia po zakupie."}
+      ],
+      "uwagi": [
+        "Od rocznika 2027 winieta w Austrii jest wyłącznie cyfrowa (koniec naklejek na szybę).",
+        "Odcinki specjalne (Streckenmaut: A13 Brenner, A10 Tauern/Katschberg, S16 Arlberg, A11 Karawanken, A9 Pyhrn) są płatne osobno poza winietą.",
+        "18-dniowa karencja ASFINAG nie dotyczy zakupu stacjonarnego (np. stacje paliw, punkty ÖAMTC/ARBÖ) ani winiet 1- i 10-dniowych."
+      ]
+    },
+    "SK": {
+      "nazwa": "Słowacja",
+      "system": "winieta",
+      "winieta": true,
+      "waluta": "EUR",
+      "operator": "NDS / eznamka.sk",
+      "zrodlo_url": "https://eznamka.sk/en/electronic-vignettes/types-and-prices",
+      "max_dni_naprzod": 60,
+      "motocykl_zwolniony": true,
+      "przyczepa_osobna": false,
+      "produkty": [
+        {"kod": "d1", "nazwa": "1 dzień", "dni": 1, "cena_2026": 8.10, "cena_2027": 8.10, "regula": "1 dzień kalendarzowy do 23:59 (nie 24 godziny)."},
+        {"kod": "d10", "nazwa": "10 dni", "dni": 10, "cena_2026": 10.80, "cena_2027": 10.80, "regula": "10 kolejnych dni kalendarzowych z dniem rozpoczęcia włącznie."},
+        {"kod": "d30", "nazwa": "30 dni", "dni": 30, "cena_2026": 17.10, "cena_2027": 17.10, "regula": "30 kolejnych dni kalendarzowych z dniem rozpoczęcia włącznie."},
+        {"kod": "y", "nazwa": "365 dni", "dni": 365, "cena_2026": 90.00, "cena_2027": 90.00, "regula": "365 dni od wybranej daty startu."}
+      ],
+      "uwagi": [
+        "Motocykle (pojazdy jednośladowe) są zwolnione.",
+        "Start winiety można przesunąć maksymalnie o 60 dni naprzód.",
+        "Dla zestawu auto + przyczepa powyżej 3,5 t DMC potrzebna jest osobna winieta na przyczepę."
+      ]
+    },
+    "HU": {
+      "nazwa": "Węgry",
+      "system": "winieta",
+      "winieta": true,
+      "waluta": "HUF",
+      "operator": "NÚSZ / nemzetiutdij.hu",
+      "zrodlo_url": "https://nemzetiutdij.hu/en/e-vignette/tolls/e-vignette-rates",
+      "max_dni_naprzod": 365,
+      "motocykl_zwolniony": false,
+      "przyczepa_osobna": false,
+      "produkty": [
+        {"kod": "d1", "nazwa": "1 dzień (D1)", "dni": 1, "cena_2026": 5550, "cena_2027": 5630, "regula": "Dzień kalendarzowy do 24:00 (przy zakupie na dziś od chwili zakupu do północy)."},
+        {"kod": "d10", "nazwa": "10 dni (D1)", "dni": 10, "cena_2026": 6900, "cena_2027": 6990, "regula": "Dzień rozpoczęcia plus 9 kolejnych dni kalendarzowych do 24:00."},
+        {"kod": "m1", "nazwa": "1 miesiąc (D1)", "typ_okresu": "miesiac_1", "cena_2026": 11170, "cena_2027": 11320, "regula": "Od daty startu do północy tego samego dnia kolejnego miesiąca."},
+        {"kod": "y", "nazwa": "roczna (D1)", "typ_okresu": "rok_kalendarzowy_13m", "cena_2026": 61760, "cena_2027": 62560, "regula": "Od 1 stycznia danego roku do 31 stycznia roku następnego."}
+      ],
+      "uwagi": [
+        "Od 1 stycznia 2027 r. auta osobowe M1/M1G do 3,5 t z 8 lub 9 miejscami przechodzą z droższej kategorii D2 do D1. Przy starcie w 2026 r. nadal wymagają D2.",
+        "Przyczepa za autem kategorii D1 nie wymaga osobnej winiety; za pojazdem D2 wymaga winiety U.",
+        "Winietę trzeba kupić przed wjazdem na płatny odcinek (od 60 minut po wjeździe bez winiety naliczana jest dopłata)."
+      ]
+    },
+    "SI": {
+      "nazwa": "Słowenia",
+      "system": "winieta",
+      "winieta": true,
+      "waluta": "EUR",
+      "operator": "DARS / evinjeta.dars.si",
+      "zrodlo_url": "https://evinjeta.dars.si/en",
+      "max_dni_naprzod": 30,
+      "motocykl_zwolniony": false,
+      "przyczepa_osobna": false,
+      "produkty": [
+        {"kod": "w", "nazwa": "7 dni", "dni": 7, "cena_2026": 16.00, "cena_2027": 16.00, "cena_2b_2027": 32.00, "cena_motocykl_2027": 8.00, "regula": "7 kolejnych dni kalendarzowych. Uwaga: urlop od soboty do soboty to 8 dni, więc 1 winieta tygodniowa nie pokrywa powrotu."},
+        {"kod": "m", "nazwa": "1 miesiąc", "typ_okresu": "miesiac_1", "cena_2026": 32.00, "cena_2027": 32.00, "cena_2b_2027": 64.10, "regula": "W klasie 2A kosztuje w DARS 32 €, tyle samo co dwie tygodniowe. Dla wyjazdu 8–30 dni eliminuje ryzyko pomyłki dat."},
+        {"kod": "y", "nazwa": "roczna (365 dni)", "dni": 365, "cena_2026": 117.50, "cena_2027": 117.50, "cena_2b_2027": 235.00, "cena_motocykl_2027": 58.70, "regula": "365 dni od wybranej daty startu."}
+      ],
+      "uwagi": [
+        "Klasa 2A: auta do 3,5 t o wysokości poniżej 1,30 m nad przednią osią oraz pojazdy zarejestrowane jako kamper. Klasa 2B: wyższe vany i busy (od 1,30 m).",
+        "Odcinki nadmorskie H5 i H6 (Škofije–Koper–Izola) są zwolnione z winiety od 1 stycznia 2026 r.",
+        "Tunel Karawanki (A11) jest płatny osobno (9,00 € na północ według cennika DARS z grudnia 2026)."
+      ]
+    },
+    "CH": {
+      "nazwa": "Szwajcaria",
+      "system": "winieta",
+      "winieta": true,
+      "waluta": "CHF",
+      "operator": "BAZG / e-vignette.ch",
+      "zrodlo_url": "https://www.bazg.admin.ch/bazg/en/home/services/services-individuals/strassenabgaben-private/vignette-autobahngebuehren.html",
+      "max_dni_naprzod": 365,
+      "motocykl_zwolniony": false,
+      "przyczepa_osobna": true,
+      "produkty": [
+        {"kod": "y", "nazwa": "roczna", "typ_okresu": "rok_winietowy_14m", "cena_2026": 40.00, "cena_2027": 40.00, "cena_motocykl_2027": 40.00, "regula": "Brak winiet krótkoterminowych. Rocznik 2027 ważny od 1.12.2026 do 31.01.2028 (14 miesięcy)."}
+      ],
+      "uwagi": [
+        "Przyczepa lub przyczepa kempingowa do 3,5 t ciągnięta przez samochód potrzebuje własnej, drugiej winiety (40 CHF).",
+        "Tunel Gotthard jest w cenie winiety; tunele Wielka Przełęcz św. Bernarda i Munt la Schera są płatne osobno."
+      ]
+    },
+    "HR": {
+      "nazwa": "Chorwacja",
+      "system": "odcinkowy_bez_bramek_2027",
+      "winieta": false,
+      "waluta": "EUR",
+      "operator": "HAC / Bina-Istra / AZM (system Crolibertas od 1.03.2027)",
+      "zrodlo_url": "https://www.hac.hr/en",
+      "data_bez_bramek": "2027-03-01",
+      "uwagi": [
+        "W Chorwacji nie ma winiety; płacisz za przejechany odcinek (np. Zagrzeb–Split 26,40 € według cennika HAC z grudnia 2026).",
+        "Do 28 lutego 2027 r. działają tradycyjne bramki (karta, gotówka, ENC).",
+        "Od 1 marca 2027 r. rusza ogólnokrajowy system bez bramek Crolibertas (MLFF): dla auta osobowego wymagana jest wcześniejsza rejestracja numeru rejestracyjnego z kartą (ALPR) lub urządzenie ENC. Przejazd bez rejestracji to opłata plus 120 € kary ustawowej."
+      ]
+    },
+    "DE": {
+      "nazwa": "Niemcy",
+      "system": "bezplatne_do_3_5t",
+      "winieta": false,
+      "operator": "Autobahn GmbH",
+      "zrodlo_url": "https://www.autobahn.de",
+      "uwagi": [
+        "Autostrady w Niemczech są bezpłatne dla samochodów osobowych i kamperów do 3,5 t.",
+        "W wybranych miastach obowiązują strefy ekologiczne (Umweltzone) z zieloną naklejką."
+      ]
+    },
+    "IT": {
+      "nazwa": "Włochy",
+      "system": "odcinkowy_i_free_flow",
+      "winieta": false,
+      "waluta": "EUR",
+      "operator": "Autostrade per l'Italia, Pedemontana Lombarda, Asti-Cuneo",
+      "zrodlo_url": "https://www.autostrade.it",
+      "uwagi": [
+        "Brak winiet: na większości autostrad płacisz na bramkach za przejechany odcinek.",
+        "Odcinki bez bramek (Free Flow): Pedemontana Lombarda (A36, A59, A60) oraz Asti-Cuneo (A33). Bez urządzenia Telepass/UnipolMove opłatę trzeba uregulować online w ciągu 15 dni kalendarzowych."
+      ]
+    },
+    "FR": {
+      "nazwa": "Francja",
+      "system": "odcinkowy_i_flux_libre",
+      "winieta": false,
+      "waluta": "EUR",
+      "operator": "Sanef, ALIAE, Atosca, VINCI",
+      "zrodlo_url": "https://www.ecologie.gouv.fr/peage-flux-libre",
+      "uwagi": [
+        "Brak winiet: na większości autostrad płacisz na bramkach.",
+        "Odcinki bez bramek (Flux Libre): A13, A14, A29, A131, A154, A4 Boulay (Sanef), A79 (ALIAE), A69 (Atosca). Opłatę bez czytnika trzeba wnieść online w ciągu 72 godzin od przejazdu."
+      ]
+    }
+  },
+  "odcinki_specjalne": [
+    {
+      "id": "AT_A13_BRENNER",
+      "kraj": "AT",
+      "typ": "platny_tunel_odcinek",
+      "nazwa": "Autostrada Brenner (A13)",
+      "drogi": ["A13", "E45", "BRENNER"],
+      "oplata_2027_eur": 13.00,
+      "oplata_2026_eur": 12.50,
+      "kierunek": "w jedną stronę",
+      "jak_placic": "Osobna opłata odcinkowa ASFINAG (nie wchodzi w skład winiety). Bramka Schönberg lub zakup cyfrowy na numer rejestracyjny przed wyjazdem.",
+      "zrodlo": "ASFINAG Streckenmaut, sprawdzone 30.12.2026",
+      "bbox": [47.00, 11.35, 47.27, 11.55]
+    },
+    {
+      "id": "AT_A10_TAUERN",
+      "kraj": "AT",
+      "typ": "platny_tunel_odcinek",
+      "nazwa": "Tunele Tauern i Katschberg (A10)",
+      "drogi": ["A10", "E55", "TAUERN", "KATSCHBERG"],
+      "oplata_2027_eur": 15.50,
+      "oplata_2026_eur": 15.00,
+      "kierunek": "w jedną stronę",
+      "jak_placic": "Osobna opłata odcinkowa ASFINAG poza winietą (bramka St. Michael lub zakup cyfrowy).",
+      "zrodlo": "ASFINAG Streckenmaut, sprawdzone 30.12.2026",
+      "bbox": [47.02, 13.38, 47.26, 13.65]
+    },
+    {
+      "id": "AT_S16_ARLBERG",
+      "kraj": "AT",
+      "typ": "platny_tunel_odcinek",
+      "nazwa": "Tunel Arlberg (S16)",
+      "drogi": ["S16", "E60", "ARLBERG"],
+      "oplata_2027_eur": 13.50,
+      "oplata_2026_eur": 13.00,
+      "kierunek": "w jedną stronę",
+      "jak_placic": "Osobna opłata odcinkowa ASFINAG poza winietą.",
+      "zrodlo": "ASFINAG Streckenmaut, sprawdzone 30.12.2026",
+      "bbox": [47.10, 10.08, 47.16, 10.30]
+    },
+    {
+      "id": "AT_A11_KARAWANKEN",
+      "kraj": "AT",
+      "typ": "platny_tunel_odcinek",
+      "nazwa": "Tunel Karawanki (A11 / A2)",
+      "drogi": ["A11", "E61", "KARAWANKEN", "KARAWANKI"],
+      "oplata_2027_eur": 9.30,
+      "oplata_2026_eur": 9.00,
+      "kierunek": "na południe 9,30 € (ASFINAG 2027); na północ 9,00 € (DARS, stan XII 2026)",
+      "jak_placic": "Płatny osobno poza winietą austriacką i słoweńską. Cyfrowa opłata ASFINAG działa tylko w kierunku na południe; powrót płacisz na bramce DARS.",
+      "zrodlo": "ASFINAG i DARS, sprawdzone 30.12.2026",
+      "bbox": [46.43, 13.95, 46.55, 14.12]
+    },
+    {
+      "id": "AT_A9_PYHRN",
+      "kraj": "AT",
+      "typ": "platny_tunel_odcinek",
+      "nazwa": "Tunele Bosruck i Gleinalm (A9 Pyhrn)",
+      "drogi": ["A9", "E57", "PYHRN", "BOSRUCK", "GLEINALM"],
+      "oplata_2027_eur": 18.50,
+      "oplata_2026_eur": 18.00,
+      "kierunek": "oba tunele razem w jedną stronę (Bosruck + Gleinalm)",
+      "jak_placic": "Osobna opłata odcinkowa ASFINAG poza winietą (można kupić pojedynczy tunel lub pakiet Pyhrn).",
+      "zrodlo": "ASFINAG Streckenmaut, sprawdzone 30.12.2026",
+      "bbox": [47.18, 14.25, 47.65, 15.15]
+    },
+    {
+      "id": "HR_CROLIBERTAS",
+      "kraj": "HR",
+      "typ": "bez_bramek",
+      "od_daty": "2027-03-01",
+      "nazwa": "Chorwacja — system bez bramek Crolibertas (HAC, Bina-Istra, AZM)",
+      "drogi": ["HR_A1", "HR_A2", "HR_A3", "HR_A4", "HR_A6", "HR_A8", "HR_A9", "CROLIBERTAS", "HAC"],
+      "termin_platnosci": "Rejestracja numeru rejestracyjnego z kartą (ALPR) PRZED wjazdem lub urządzenie ENC",
+      "jak_placic": "Do 28.02.2027 klasyczne bramki. Od 1.03.2027 brak szlabanów: zarejestruj numer w portalu crolibertas.hr lub użyj ENC. Jazda bez rejestracji grozi dopłatą ustawową 120 €.",
+      "zrodlo": "HAC / crolibertas.hr, sprawdzone 30.12.2026",
+      "bbox": [43.20, 13.50, 46.45, 19.20]
+    },
+    {
+      "id": "PL_A4_KATOWICE_KRAKOW",
+      "kraj": "PL",
+      "typ": "zmiana_2027",
+      "do_daty": "2027-03-15",
+      "nazwa": "Polska — A4 Katowice–Kraków (koniec opłat od 16.03.2027)",
+      "drogi": ["PL_A4", "A4_KATOWICE_KRAKOW", "STALEXPORT"],
+      "jak_placic": "Do 15.03.2027 płatna na bramkach lub videotolling (Stalexport). Od 16.03.2027 bezpłatna dla aut osobowych do 3,5 t pod zarządem GDDKiA.",
+      "zrodlo": "GDDKiA, sprawdzone 30.12.2026",
+      "bbox": [50.06, 19.10, 50.25, 19.82]
+    },
+    {
+      "id": "FR_SANEF_A13_A14",
+      "kraj": "FR",
+      "typ": "bez_bramek",
+      "nazwa": "Francja Flux Libre — A13, A14, A29, A131, A154, A4 Boulay (Sanef)",
+      "drogi": ["FR_A13", "FR_A14", "FR_A29", "FR_A131", "FR_A154", "FR_A4_BOULAY", "A14", "A29", "SANEF", "FLUX_LIBRE"],
+      "termin_platnosci": "72 godziny od przejazdu (sanef.com lub punkty Nirio)",
+      "jak_placic": "Brak bramek: kamery odczytują tablicę. Zapłać w ciągu 72 h na sanef.com (później dopłata +10 €, po 15 dniach +90 €, po 2 mies. 375 €). Nie klikaj linków z SMS-ów.",
+      "zrodlo": "Sanef / ecologie.gouv.fr, sprawdzone 30.12.2026",
+      "bbox": [48.85, -0.40, 49.65, 2.25]
+    },
+    {
+      "id": "FR_ALIAE_A79",
+      "kraj": "FR",
+      "typ": "bez_bramek",
+      "nazwa": "Francja Flux Libre — A79 Montmarault–Digoin (ALIAE)",
+      "drogi": ["A79", "FR_A79", "ALIAE"],
+      "termin_platnosci": "72 godziny od przejazdu (paiement.aliae.com)",
+      "jak_placic": "Brak bramek. Opłata online na paiement.aliae.com w ciągu 72 godzin lub automatycznie z czytnikiem.",
+      "zrodlo": "ALIAE / ecologie.gouv.fr, sprawdzone 30.12.2026",
+      "bbox": [46.25, 2.95, 46.60, 4.05]
+    },
+    {
+      "id": "FR_ATOSCA_A69",
+      "kraj": "FR",
+      "typ": "bez_bramek",
+      "nazwa": "Francja Flux Libre — A69 Tuluza–Castres (Atosca)",
+      "drogi": ["A69", "FR_A69", "ATOSCA"],
+      "termin_platnosci": "72 godziny od przejazdu (paiement.atosca.fr)",
+      "jak_placic": "Brak bramek. Opłata online na paiement.atosca.fr w ciągu 72 godzin.",
+      "zrodlo": "Atosca / ecologie.gouv.fr, sprawdzone 30.12.2026",
+      "bbox": [43.52, 1.60, 43.68, 2.30]
+    },
+    {
+      "id": "IT_A36_PEDEMONTANA",
+      "kraj": "IT",
+      "typ": "bez_bramek",
+      "nazwa": "Włochy Free Flow — Pedemontana Lombarda (A36, A59, A60)",
+      "drogi": ["A36", "A59", "A60", "PEDEMONTANA"],
+      "termin_platnosci": "15 dni kalendarzowych od przejazdu (pedemontana.com)",
+      "jak_placic": "Brak bramek na północ od Mediolanu. Bez Telepass/UnipolMove zapłać online w ciągu 15 dni na pedemontana.com.",
+      "zrodlo": "Autostrada Pedemontana Lombarda, sprawdzone 30.12.2026",
+      "bbox": [45.60, 8.75, 45.85, 9.45]
+    },
+    {
+      "id": "IT_A33_ASTI_CUNEO",
+      "kraj": "IT",
+      "typ": "bez_bramek",
+      "nazwa": "Włochy Free Flow — Asti–Cuneo (A33)",
+      "drogi": ["A33", "ASTI_CUNEO"],
+      "termin_platnosci": "15 dni kalendarzowych od przejazdu (asticuneo.it)",
+      "jak_placic": "Brak bramek w Piemoncie. Bez urządzenia pokładowego zapłać online w ciągu 15 dni na asticuneo.it.",
+      "zrodlo": "Autostrada Asti-Cuneo, sprawdzone 30.12.2026",
+      "bbox": [44.50, 7.60, 44.85, 8.20]
+    }
+  ]
+}
